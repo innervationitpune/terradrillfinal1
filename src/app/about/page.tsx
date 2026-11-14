@@ -316,8 +316,8 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 { name: "Manas Joshi", title: "Founder & Managing Director", desc: "Driving corporate strategy, growth, and long-term vision." },
-                { name: "Ajinkya Dandawate", title: "Director, Projects & Operations", desc: "Leading safe, efficient, and high-quality project execution." },
-                { name: "Anaya Joshi", title: "Director, Business Development & Stakeholder Relations", desc: "Strengthening client partnerships and government engagement." }
+                { name: "Rajat Fadtare", title: "Director, Projects & Operations", desc: "Leading safe, efficient, and high-quality project execution." },
+                { name: "Shubham Badade", title: "Director, Business Development & Stakeholder Relations", desc: "Strengthening client partnerships and government engagement." }
               ].map((leader, i) => (
                 <motion.div
                   key={i}
@@ -354,10 +354,7 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold text-white mb-2 font-display">Adv. Neha Uday Fadtare <span className="text-white/50 text-sm font-sans ml-2">(M.Sc, LL.B)</span></h3>
               <p className="text-white/80 leading-relaxed font-light text-base mt-4">Senior Legal Advisor – Corporate Law, Arbitration & Risk Management</p>
             </motion.div>
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="bg-navy p-10 rounded-lg border-l-4 border-primary shadow-xl">
-              <h3 className="text-2xl font-bold text-white mb-2 font-display">Adv. Sanskruti Zawar <span className="text-white/50 text-sm font-sans ml-2">(B.A. LL.B)</span></h3>
-              <p className="text-white/80 leading-relaxed font-light text-base mt-4">Legal Counsel – Contracts, Compliance & Regulatory Affairs</p>
-            </motion.div>
+
           </div>
         </section>
 
