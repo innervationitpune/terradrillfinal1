@@ -16,7 +16,7 @@ export default function ParallaxFooter() {
   const y = useTransform(
     scrollYProgress,
     [0, 1],
-    ["-20%", "0%"]
+    ["-10%", "0%"]
   );
 
   const opacity = useTransform(
@@ -27,14 +27,14 @@ export default function ParallaxFooter() {
 
   return (
     <div
-      className="relative h-auto md:h-[600px]"
+      className="relative h-auto md:h-[950px]"
       style={{
         clipPath:
           "polygon(0% 0, 100% 0%, 100% 100%, 0 100%)"
       }}
     >
 
-      <div className="relative md:fixed bottom-0 w-full h-auto md:h-[600px] bg-[#020612] z-0 flex flex-col justify-between pt-16 md:pt-24 pb-8 px-6 md:px-12 lg:px-20 overflow-hidden">
+      <div className="relative md:fixed bottom-0 w-full h-auto md:h-[950px] bg-[#020612] z-0 flex flex-col justify-between pt-16 md:pt-24 pb-8 px-6 md:px-12 lg:px-20 overflow-hidden">
 
         {/* Glow Effects */}
         <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-[#ff5500]/5 rounded-full blur-[120px] pointer-events-none" />
